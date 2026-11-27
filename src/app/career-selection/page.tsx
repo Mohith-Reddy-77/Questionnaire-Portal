@@ -148,13 +148,19 @@ export default function CareerSelectionPage() {
 
               <div className="space-y-1">
                 <span className="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider">
-                  Diagnostic Exit Completed
+                  Step 1 Complete
                 </span>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-950 dark:text-white">
-                  Congratulations, {assessment.studentName}!
+                  Well done, {assessment.studentName}! You completed Step 1.
                 </h1>
-                <p className="text-sm text-slate-600 dark:text-slate-300">
-                  You have successfully chosen your target career {selectedCareers.length === 1 ? 'path' : 'paths'}:
+                <p className="text-base text-slate-700 dark:text-slate-200 max-w-2xl mx-auto pt-2">
+                  Next is your <strong className="text-orange-500">Career Discovery Call</strong>, where the reports of your assessment will be discussed in detail.
+                </p>
+                <p className="text-base font-bold text-slate-900 dark:text-white pt-1">
+                  See you on the call then!
+                </p>
+                <p className="text-sm text-slate-600 dark:text-slate-300 pt-3">
+                  Your chosen career {selectedCareers.length === 1 ? 'path' : 'paths'}:
                 </p>
                 <div className="flex flex-wrap gap-2 justify-center pt-2">
                   {selectedCareers.map(c => (
