@@ -10,7 +10,6 @@ import {
   RotateCcw,
   Check,
   PartyPopper,
-  Download,
   AlertCircle
 } from 'lucide-react';
 import { Navbar } from '@/components/navbar';
@@ -194,44 +193,6 @@ export default function CareerSelectionPage() {
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Primary Chosen Path:</span>
                   <p className="text-base font-bold text-orange-500">{primaryCareer.title}</p>
                   <p className="text-xs text-slate-400">{primaryCareer.category}</p>
-                </div>
-              </div>
-
-              {/* Selected Career Info PDFs & Downloads */}
-              <div className="space-y-4 pt-4 border-t border-slate-200 dark:border-slate-800">
-                <h3 className="text-base font-bold text-slate-950 dark:text-white flex items-center gap-2">
-                  <Download className="w-5 h-5 text-orange-500" />
-                  <span>Download Selected Career Guides & Handouts</span>
-                </h3>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {selectedCareers.map((c) => (
-                    <div key={c.id} className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between gap-3 shadow-sm">
-                      <div>
-                        <span className="px-2 py-0.5 rounded bg-orange-500/10 text-orange-600 dark:text-orange-400 text-[9px] font-mono font-bold uppercase">
-                          {c.badge}
-                        </span>
-                        <h4 className="text-sm font-bold text-slate-900 dark:text-white mt-1">{c.title}</h4>
-                      </div>
-                      <div>
-                        {c.pdfUrl ? (
-                          <a
-                            href={c.pdfUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="w-full py-2 px-3 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition flex items-center justify-center gap-1.5 shadow-sm"
-                          >
-                            <Download className="w-3.5 h-3.5" />
-                            <span>Download Career PDF</span>
-                          </a>
-                        ) : (
-                          <div className="p-2 rounded-lg bg-slate-50 dark:bg-slate-800/80 text-center text-[10px] text-slate-400 border border-slate-200/60 dark:border-slate-800">
-                            No additional PDF uploaded by admin
-                          </div>
-                        )}
-                      </div>
-                    </div>
-                  ))}
                 </div>
               </div>
 
