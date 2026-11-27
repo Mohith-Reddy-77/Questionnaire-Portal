@@ -3,9 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { 
-  Award, 
   Sparkles, 
-  BookOpen, 
   ArrowRight, 
   RotateCcw,
   Check,
@@ -172,57 +170,8 @@ export default function CareerSelectionPage() {
               </div>
             </GlassCard>
 
-            {/* Official Career Alignment Certificate Card */}
-            <GlassCard className="p-8 border-slate-200 dark:border-slate-800 space-y-6 shadow-2xl">
-              <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
-                <div className="flex items-center gap-3">
-                  <Award className="w-7 h-7 text-orange-500" />
-                  <div>
-                    <h2 className="text-xl font-bold text-slate-950 dark:text-white">Official Career Alignment Summary</h2>
-                    <p className="text-xs text-slate-500">READY Student Diagnostic Exit Certificate</p>
-                  </div>
-                </div>
-
-                <span className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono text-xs font-bold">
-                  Exit Timestamp: {new Date().toLocaleDateString()}
-                </span>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Student Candidate:</span>
-                  <p className="text-base font-bold text-slate-900 dark:text-white">{assessment.studentName}</p>
-                  <p className="text-xs text-slate-400">{assessment.studentEmail}</p>
-                </div>
-
-                <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Primary Chosen Path:</span>
-                  <p className="text-base font-bold text-orange-500">{primaryCareer.title}</p>
-                  <p className="text-xs text-slate-400">{primaryCareer.category}</p>
-                </div>
-              </div>
-
-              {/* Recommended Action Roadmap */}
-              <div className="space-y-4 pt-4 border-t border-slate-200 dark:border-slate-800">
-                <h3 className="text-base font-bold text-slate-950 dark:text-white flex items-center gap-2">
-                  <BookOpen className="w-5 h-5 text-orange-500" />
-                  <span>Next Learning Milestones For Your Chosen Path</span>
-                </h3>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {(primaryCareer.recommendedRoadmap || []).map((step, idx) => (
-                    <div key={idx} className="p-3.5 rounded-xl bg-white/70 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
-                      <span className="w-6 h-6 rounded-lg bg-orange-500/10 text-orange-500 font-mono text-xs font-bold flex items-center justify-center shrink-0">
-                        {idx + 1}
-                      </span>
-                      <p className="text-xs font-semibold text-slate-700 dark:text-slate-300 pt-0.5">{step}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Action Buttons */}
-              <div className="pt-6 flex flex-wrap items-center justify-between gap-4">
+            {/* Action Buttons */}
+            <div className="flex flex-wrap items-center justify-between gap-4">
                 <button
                   onClick={() => setIsConfirmed(false)}
                   className="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-slate-900 text-xs font-semibold transition flex items-center gap-2"
@@ -239,7 +188,6 @@ export default function CareerSelectionPage() {
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
-            </GlassCard>
           </div>
         ) : (
           /* CAREER SELECTION CHOOSER VIEW */
